@@ -1,10 +1,15 @@
+# Ignore everything
+/*
+# Except the README and .gitignore itself
+!README.md
+!.gitignore
+
+# Standard ignores
+.DS_Store
 venv/
-__pycache__/
-*.pyc
 build/
 dist/
 *.spec
-.DS_Store
 *.dmg
 *.icns
 icon.png
